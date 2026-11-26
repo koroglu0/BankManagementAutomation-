@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Alan modeli: hiçbir dış pakete bağımlı değildir. -->
+  <PropertyGroup>
+    <RootNamespace>BankManagement.Entities</RootNamespace>
+  </PropertyGroup>
+
+</Project>

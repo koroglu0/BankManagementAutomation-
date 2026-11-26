@@ -1,0 +1,17 @@
+# Derleme çıktıları
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+.vscode/
+*.log
+
+# Gizli bilgiler: bağlantı dizesi, API anahtarı, parola repoya girmez
+appsettings.*.json
+*.local.json
+.env
+connection.json
+secrets.json
+test-kullanicilari.txt
