@@ -1,0 +1,18 @@
+# Yerel araç / editör ayarları
+.claude/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Derleme çıktıları
+bin/
+obj/
+publish/
+
+# Gizli bilgiler: bağlantı dizesi, API anahtarı, parola repoya girmez
+.env
+*.local.json
+secrets.json
+connection.json
+test-kullanicilari.txt
