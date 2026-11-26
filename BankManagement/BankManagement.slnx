@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BankManagement.Business/BankManagement.Business.csproj" />
+    <Project Path="src/BankManagement.DataAccess/BankManagement.DataAccess.csproj" />
+    <Project Path="src/BankManagement.Entities/BankManagement.Entities.csproj" />
+    <Project Path="src/BankManagement.UI/BankManagement.UI.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,9 @@
+global using BankManagement.Business;
+global using BankManagement.Business.Security;
+global using BankManagement.Business.Services;
+global using BankManagement.Entities;
+global using BankManagement.Entities.Enums;
+global using BankManagement.Entities.Exceptions;
+global using BankManagement.UI.Components;
+global using BankManagement.UI.Infrastructure;
+global using Microsoft.Extensions.DependencyInjection;
